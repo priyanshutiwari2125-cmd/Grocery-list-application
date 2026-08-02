@@ -50,10 +50,13 @@ WED/
 
 ## 🚀 Running the Application
 
-Both the frontend and backend servers are **already running** on your local machine! You can access them at:
+* **Live Demo (Web App)**: [https://priyanshutiwari2125-cmd.github.io/Grocery-list-application/](https://priyanshutiwari2125-cmd.github.io/Grocery-list-application/) *(Operates in offline/Local Storage fallback mode if no local Java server is running)*
+
+For local development with persistent database storage:
 * **Frontend Web App**: [http://localhost:5173/](http://localhost:5173/)
 * **Java Backend API**: [http://localhost:8080/api/grocery](http://localhost:8080/api/grocery)
 * **H2 Database Console**: [http://localhost:8080/h2-console](http://localhost:8080/h2-console) (JDBC URL: `jdbc:h2:file:./data/grocerydb`, Username: `sa`, Password: `password`)
+
 
 ### To run them again manually:
 
